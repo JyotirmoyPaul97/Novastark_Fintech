@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: sentinel-upi-cyber-safety
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: SENTINEL_ENV
+        value: production
+      - key: PSP_INTEGRATION_MODE
+        value: simulated_psp_sandbox
+      - key: JWT_SECRET_KEY
+        generateValue: true

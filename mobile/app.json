@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "SentinelUPI Citizen Guard",
+    "slug": "sentinel-upi-citizen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "in.gov.sentinelupi.citizen",
+      "permissions": [
+        "CAMERA"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "in.gov.sentinelupi.citizen",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used strictly on-demand to scan UPI QR codes for fraud indicators."
+      }
+    }
+  }
+}
