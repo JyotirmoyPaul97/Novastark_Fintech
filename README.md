@@ -1,5 +1,7 @@
 # SENTINEL-UPI — National & International Cyber-Financial Threat Intelligence Platform
 
+[Cick Here to launch The App](https://practical-tranquility-production-1c6ce4fe.up.railway.app/)
+
 A modular, government-grade AI cybersecurity ecosystem designed to detect, analyze, prevent, and report UPI payment fraud, multilingual scam messages, phishing portals, and coordinated fraud rings in collaboration with **MeitY, I4C, NPCI, RBI, State Cybercrime Departments, and US CISA / FinCEN** liaison teams.
 
 > **Important Integration Boundary**: During development, SentinelUPI operates in `simulated_psp_sandbox` mode using synthetic transaction data and an explicit `AuthorizedPSPAdapter` interface. Real-world transaction interception or blocking must only be performed inside authorized bank/PSP/NPCI financial rails.
